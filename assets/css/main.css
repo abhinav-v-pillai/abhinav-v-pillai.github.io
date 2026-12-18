@@ -1503,3 +1503,21 @@ section,
   border: 1px solid color-mix(in srgb, var(--default-color), transparent 75%);
   border-radius: 4px;
 }
+
+.btn-resume {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  padding: 8px 20px;
+  border: 2px solid var(--accent-color);
+  border-radius: 4px;
+  color: var(--accent-color);
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-resume:hover {
+  background-color: var(--accent-color);
+  color: var(--contrast-color);
+}
