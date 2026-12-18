@@ -72,9 +72,8 @@
                         <div class="row d-flex justify-content-center text-center">
                             <div class="col-lg-8">
                                 <h1>Resume</h1>
-                                <!--
-                                <p class="mb-0">Odio et unde deleniti. Deserunt numquam exercitationem. Officiis quo odio sint voluptas consequatur ut a odio voluptatem. Sit dolorum debitis veritatis natus dolores. Quasi ratione sint. Sit quaerat ipsum dolorem.</p>
-                                -->
+                                <p class="mb-0">Research, projects, and education in safe robot learning, control, and human-robot interaction.</p>
+                                <a href="https://drive.google.com/drive/folders/19JkzLdB3DUbpOrJypu2t4Ut8kTnycgjd?usp=sharing" target="_blank" rel="noopener" class="btn-resume"><i class="bi bi-file-earmark-pdf"></i> Latest résumé (PDF)</a>
                             </div>
                         </div>
                     </div>
@@ -91,111 +90,149 @@
 
             <!-- Resume Section -->
             <section id="resume" class="resume section">
-
                 <div class="container">
-
                     <div class="row">
-
                         <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-
                             <h3 class="resume-title">Education</h3>
                             <div class="resume-item">
-                                <h4>PhD in Aerospace Engineering</h4>
-                                <h5>2025 - Present</h5>
-                                <p><em>Arizona State University, Tempe, USA</em></p>
-                                <p>Fulton Scholarship; GPA 4.00</p>
-                            </div><!-- Edn Resume Item -->
-                            <div class="resume-item">
-                                <h4>Bachelor of Technology in Mechanical Engineering</h4>
-                                <h5>2021 - 2025</h5>
-                                <p><em>Indian Institute of Technology, Kharagpur, India</em></p>
-                                <p>CGPA 8.34</p>
-                            </div><!-- Edn Resume Item -->
-
-                            <h3 class="resume-title">Internships</h3>
-                            <div class="resume-item">
-                                <h4>Summer Research Intern</h4>
-                                <h5>May 2024 - August 2024</h5>
-                                <p><em>SLURM Lab, University of Southern California</em></p>
+                                <h4>PhD, Aerospace Engineering</h4>
+                                <h5>2025 &ndash; Present</h5>
+                                <p><em>Arizona State University, Tempe, AZ</em></p>
                                 <ul>
-                                    <li>Carried out research on latent space representations for robot manipulation with Professors Daniel Seita and Lars Lindemann</li>
-                                    <li>Set up a robosuite simulation scene in a Linux environment for precise modeling and simulation of a Franka Panda 7-DOF robotic arm</li>
-                                    <li>Built a Vector-Quantized Variational Autoencoder (VQ-VAE) in PyTorch to capture latent space representations of object configurations</li>
-                                    <li>Fine-tuned loss functions and hyperparameters to reduce dimensionality from 307,200 to 2 while retaining 100% of task-relevant features</li>
+                                    <li>GPA: 4.00 / 4.00; Fulton Scholarship</li>
+                                    <li>Advisor: Professor Kunal Garg, Safe Robotics Group</li>
                                 </ul>
-                            </div><!-- Edn Resume Item -->
-
+                            </div><!-- End Resume Item -->
                             <div class="resume-item">
-                                <h4>Controls Intern</h4>
-                                <h5>December 2023</h5>
-                                <p><em>Strider Robotics, IISc Bangalore</em></p>
+                                <h4>B.Tech, Mechanical Engineering</h4>
+                                <h5>2021 &ndash; 2025</h5>
+                                <p><em>Indian Institute of Technology Kharagpur, India</em></p>
                                 <ul>
-                                    <li>Conducted research on robot leg dynamics and BLDC motor control under the supervision of Professor Shishir N Y Kolathaya</li>
-                                    <li>Interfaced an ODrive Pro motor driver with Python to control position, velocity, and torque of a U12II Type 2 UAV motor</li>
-                                    <li>Performed gravity compensation under varying loads for both 1-DOF and 2-DOF linkages; tuned gains for optimal response</li>
-                                    <li>Implemented inverse kinematics in C++ for following specified end-effector trajectories; accomplished semi-elliptical motion</li>
+                                    <li>CGPA: 8.34 / 10</li>
+                                    <li>Undergraduate research in optimal control, state estimation, and aerial robotics</li>
                                 </ul>
-                            </div><!-- Edn Resume Item -->
-                            <h3 class="resume-title">Achievements</h3>
+                            </div><!-- End Resume Item -->
+                            <h3 class="resume-title">Research Projects</h3>
                             <div class="resume-item">
+                                <h4>Interpretable Latent Safety Certificates for Navigation</h4>
+                                <h5>Sep 2026 &ndash; Present</h5>
+                                <p><em>Safe Robotics Group, Arizona State University</em></p>
                                 <ul>
-                                    <li>Fulton Scholarship, Arizona State University (2025)</li>
-                                    <li>USC REU and Purdue SURF fellowships, with acceptance rates of 6% and 10% (2024)</li>
-                                    <li>All-India Rank 2722 (top 0.26%) in JEE Advanced and 5277 (top 0.48%) in JEE Mains (2021)</li>
+                                    <li>Designing a Koopman-style encoder that maps LiDAR histories into a bounded latent space with learned linear dynamics</li>
+                                    <li>Learning an affine latent barrier with an LP certificate of forward invariance, enabling a closed-form, solver-free safety filter</li>
+                                    <li>Built a Dubins vehicle simulator and data pipeline in Python to benchmark against BarrierFormer, a black-box transformer</li>
                                 </ul>
-                            </div><!-- Edn Resume Item -->
+                            </div><!-- End Resume Item -->
+                            <div class="resume-item">
+                                <h4>Human-Adaptive Planning in Mixed-Motive HRI</h4>
+                                <h5>Apr 2026 &ndash; Present</h5>
+                                <p><em>Safe Robotics Group, Arizona State University</em></p>
+                                <ul>
+                                    <li>Formulated a shared conveyor picking task as a MOMDP with a dual-process (habitual/rational) model of human decisions</li>
+                                    <li>Modeled latent human traits (disposition, alignment, malleability) and validated their dynamics under fixed robot policies</li>
+                                    <li>Trained recurrent PPO with particle-filter inference of human traits and a KL information-gain bonus</li>
+                                </ul>
+                            </div><!-- End Resume Item -->
+                            <div class="resume-item">
+                                <h4>Hybrid MPC-CBF for Safety-Critical Control</h4>
+                                <h5>Aug 2024 &ndash; May 2025</h5>
+                                <p><em>Control Systems Lab, IIT Kharagpur</em></p>
+                                <ul>
+                                    <li>Derived a dynamic model for differential-drive robots and implemented real-time MPC with the do-mpc Python toolbox</li>
+                                    <li>Formulated CBF-based safety filters for collision avoidance and developed an MPC-CBF framework for faster computation</li>
+                                    <li>Compared PD control, MPC, and hybrid MPC-CBF, highlighting trade-offs in performance, efficiency, and safety</li>
+                                </ul>
+                            </div><!-- End Resume Item -->
+                            <div class="resume-item">
+                                <h4>UAVs for Indoor Agriculture Challenge (ICUAS 2024)</h4>
+                                <h5>Jan 2024 &ndash; Mar 2024</h5>
+                                <p><em>Aerial Robotics Lab, IIT Kharagpur</em></p>
+                                <ul>
+                                    <li>Implemented waypoint tracking and obstacle avoidance in simulation, using a finite state machine for stable state transitions</li>
+                                    <li>Optimized UAV trajectories with stochastic gradient descent, reducing travel time by 10% and energy consumption by 16%</li>
+                                </ul>
+                            </div><!-- End Resume Item -->
                         </div>
-
                         <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
                             <h3 class="resume-title">Experience</h3>
                             <div class="resume-item">
                                 <h4>Graduate Research Associate</h4>
-                                <h5>August 2025 - Present</h5>
+                                <h5>Aug 2025 &ndash; Present</h5>
                                 <p><em>Safe Robotics Group, Arizona State University</em></p>
                                 <ul>
                                     <li>Researching provable safety in robot learning and human-robot interaction under the supervision of Professor Kunal Garg</li>
-                                    <li><strong>Interpretable latent safety certificates for navigation:</strong> designing a Koopman-style encoder that maps LiDAR histories into a bounded latent space with linear dynamics, and learning an affine barrier whose forward invariance is certified by a linear program, enabling a closed-form safety filter. Built a Dubins vehicle simulator and data pipeline to benchmark against BarrierFormer, a black-box transformer.</li>
-                                    <li><strong>Human-adaptive planning in mixed-motive HRI:</strong> formulated a shared conveyor picking task as a MOMDP with a dual-process (habitual/rational) model of human decisions and latent traits (disposition, alignment, malleability). Trained recurrent PPO agents with particle-filter trait inference and an information-gain bonus.</li>
+                                    <li>Reviewed literature on human intent, adaptation, and influence in HRI, and on learned barrier certificates for navigation</li>
+                                    <li>Pursuing two projects: interpretable latent safety certificates for navigation, and human-adaptive planning in shared tasks</li>
                                 </ul>
-                            </div><!-- Edn Resume Item -->
+                            </div><!-- End Resume Item -->
+                            <div class="resume-item">
+                                <h4>Summer Research Intern</h4>
+                                <h5>May 2024 &ndash; Aug 2024</h5>
+                                <p><em>SLURM Lab, University of Southern California</em></p>
+                                <ul>
+                                    <li>Carried out research on latent space representations for robot manipulation with Professors Daniel Seita and Lars Lindemann</li>
+                                    <li>Built a Vector-Quantized Variational Autoencoder (VQ-VAE) in PyTorch to capture latent representations of object configurations</li>
+                                    <li>Tuned loss functions and hyperparameters to reduce dimensionality from 307,200 to 2 while retaining all key features</li>
+                                </ul>
+                            </div><!-- End Resume Item -->
                             <div class="resume-item">
                                 <h4>Undergraduate Researcher</h4>
-                                <h5>May 2023 - May 2025</h5>
-                                <p><em>Control Systems Lab, IIT Kharagpur </em></p>
+                                <h5>May 2023 &ndash; May 2025</h5>
+                                <p><em>Control Systems Lab, IIT Kharagpur</em></p>
                                 <ul>
-                                    <li>Conducted research on optimal control theory and non-linear systems under the supervision of Professor Ashish R Hota</li>
-                                    <li>Implemented data-driven control in MATLAB for the Autonomous Driving Control Benchmark Challenge (IEEE CDC 2023)</li>
-                                    <li>Applied sensor fusion methods on data from multiple sources for accurate state estimation of autonomous ground vehicles</li>
+                                    <li>Conducted research on optimal control theory and nonlinear systems under the supervision of Professor Ashish R Hota</li>
+                                    <li>Fused IMU and GPS data with a Kalman filter for accurate state estimation of autonomous ground vehicles</li>
+                                    <li>Tuned PID gains with Bayesian optimization for the Autonomous Driving Control Benchmark Challenge (IEEE CDC 2023)</li>
                                 </ul>
-                            </div><!-- Edn Resume Item -->
-
+                            </div><!-- End Resume Item -->
+                            <div class="resume-item">
+                                <h4>Controls Intern</h4>
+                                <h5>Dec 2023</h5>
+                                <p><em>Strider Robotics, IISc Bangalore</em></p>
+                                <ul>
+                                    <li>Analyzed robot leg dynamics and BLDC motor control under the supervision of Professor Shishir N Y Kolathaya</li>
+                                    <li>Performed gravity compensation under varying loads for 1-DOF and 2-DOF linkages; tuned gains for optimal response</li>
+                                    <li>Implemented inverse kinematics in C++ to track end-effector trajectories, achieving a semi-elliptical walking gait</li>
+                                </ul>
+                            </div><!-- End Resume Item -->
                             <div class="resume-item">
                                 <h4>Controls Team Lead</h4>
-                                <h5>July 2022 - May 2025</h5>
-                                <p><em>Aerial Robotics Kharagpur, IIT Kharagpur </em></p>
+                                <h5>Jul 2022 &ndash; May 2025</h5>
+                                <p><em>Aerial Robotics Lab, IIT Kharagpur</em></p>
                                 <ul>
-                                    <li>Conducted research on autonomous control and path-planning for UAVs under the supervision of Professor Somesh Kumar</li>
+                                    <li>Conducted research on autonomous control and path planning for UAVs under the supervision of Professor Somesh Kumar</li>
                                     <li>Benchmarked standard control algorithms in MATLAB, Simulink, and ROS; fabricated robotic manipulators for drones</li>
                                     <li>Trained 50+ first-year students in robot programming and controller design for the Winter School of AI and Robotics 2023</li>
                                 </ul>
-                            </div><!-- Edn Resume Item -->
-
-                            <!--
+                            </div><!-- End Resume Item -->
+                            <h3 class="resume-title">Achievements</h3>
                             <div class="resume-item">
-                                <h4>Coordinator</h4>
-                                <h5>Jan 2022 - Present</h5>
-                                <p><em>Technology Robotix Society, IIT Kharagpur </em></p>
+                                <h4>Fulton Scholarship</h4>
+                                <h5>2025</h5>
+                                <p><em>Arizona State University</em></p>
                                 <ul>
+                                    <li>Awarded to top incoming PhD students for academic accomplishments</li>
                                 </ul>
-                            </div>
-                            --><!-- Edn Resume Item -->
-
+                            </div><!-- End Resume Item -->
+                            <div class="resume-item">
+                                <h4>USC REU and Purdue SURF Fellowships</h4>
+                                <h5>2024</h5>
+                                <p><em>University of Southern California; Purdue University</em></p>
+                                <ul>
+                                    <li>Selected for both summer research fellowships, with acceptance rates of 6% and 10%</li>
+                                </ul>
+                            </div><!-- End Resume Item -->
+                            <div class="resume-item">
+                                <h4>JEE Advanced and JEE Main</h4>
+                                <h5>2021</h5>
+                                <p><em>Indian national engineering entrance examinations</em></p>
+                                <ul>
+                                    <li>All-India Rank 2722 (top 0.26%) in JEE Advanced and 5277 (top 0.48%) in JEE Main</li>
+                                </ul>
+                            </div><!-- End Resume Item -->
                         </div>
-
                     </div>
-
                 </div>
-
             </section><!-- /Resume Section -->
 
         </main>
@@ -203,7 +240,7 @@
         <footer id="footer" class="footer dark-background">
             <div class="container">
                 <div class="social-links d-flex justify-content-center">
-                    <a href="https://www.linkedin.com/in/abhinav-pillai-62244b237"><i class="bi bi-linkedin"></i></a>
+                    <a href="https://www.linkedin.com/in/abhinav-pillai"><i class="bi bi-linkedin"></i></a>
                     <a href="https://github.com/abhinav-v-pillai"><i class="bi bi-github"></i></a>
                     <a href="mailto:abhinav.viju.pillai@gmail.com"><i class="bi bi-envelope"></i></a>
                 </div>
