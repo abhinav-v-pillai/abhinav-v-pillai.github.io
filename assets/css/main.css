@@ -1452,3 +1452,54 @@ section,
 .contact .php-email-form button[type=submit]:hover {
   background: color-mix(in srgb, var(--accent-color), transparent 20%);
 }
+
+
+/*--------------------------------------------------------------
+# Site customizations
+--------------------------------------------------------------*/
+.resume .resume-item h5 {
+  background-color: var(--surface-color);
+  font-size: 14px;
+  padding: 4px 12px;
+}
+
+.resume .resume-item p {
+  margin-bottom: 10px;
+}
+
+.resume .resume-title {
+  margin-top: 30px;
+}
+
+.skill-group {
+  background-color: var(--surface-color);
+  padding: 24px;
+  border-left: 3px solid var(--accent-color);
+}
+
+.skill-group h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.skill-group h3 i {
+  color: var(--accent-color);
+  font-size: 22px;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-tags span {
+  font-size: 14px;
+  padding: 4px 10px;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 75%);
+  border-radius: 4px;
+}
